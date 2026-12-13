@@ -31,7 +31,7 @@
       <strong>Canvas</strong>
     </td>
     <td align="center" width="96">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS" width="64" height="64" /></a><br />
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/css3-logo.svg" alt="CSS" width="64" height="64" /></a><br />
       <strong>CSS</strong>
     </td>
   </tr>
