@@ -1,6 +1,6 @@
 <div align="center">
 
-# Databricks Lakehouse Studio
+<img src="assets/databricks-lakehouse-studio.svg" alt="Databricks Lakehouse Studio" width="720" />
 
 ### A visual, local-first demonstration of a governed Medallion lakehouse workflow
 
@@ -8,15 +8,35 @@
 
 ### Technology stack
 
-<a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="64" height="64" /></a>
-<a href="https://react.dev/"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="64" height="64" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="64" height="64" /></a>
-<a href="https://www.sqlite.org/"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="SQLite" width="64" height="64" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML Canvas" width="64" height="64" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS" width="64" height="64" /></a>
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://www.python.org/"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="64" height="64" /></a><br />
+      <strong>Python</strong>
+    </td>
+    <td align="center" width="96">
+      <a href="https://react.dev/"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" width="64" height="64" /></a><br />
+      <strong>React</strong>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.typescriptlang.org/"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" width="64" height="64" /></a><br />
+      <strong>TypeScript</strong>
+    </td>
+    <td align="center" width="96">
+      <a href="https://www.sqlite.org/"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="SQLite" width="64" height="64" /></a><br />
+      <strong>SQLite</strong>
+    </td>
+    <td align="center" width="96">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML Canvas" width="64" height="64" /></a><br />
+      <strong>Canvas</strong>
+    </td>
+    <td align="center" width="96">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS" width="64" height="64" /></a><br />
+      <strong>CSS</strong>
+    </td>
+  </tr>
+</table>
 
-<br />
-<strong>Python · React · TypeScript · SQLite · HTML Canvas · CSS</strong>
 <br /><br />
 <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-Medallion-FF3621?style=for-the-badge" alt="Architecture: Medallion" /></a>
 

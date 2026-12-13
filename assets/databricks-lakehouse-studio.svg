@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-labelledby="title desc">
+  <title id="title">Databricks Lakehouse Studio</title>
+  <desc id="desc">Databricks-inspired lakehouse project logo with a Medallion badge</desc>
+  <g transform="translate(20 28)">
+    <rect width="104" height="104" rx="24" fill="#0F172A"/>
+    <path d="M52 20l38 21.5-38 21.4-38-21.4L52 20zm-38 29.8l38 21.4 38-21.4v10.9L52 82.1l-38-21.4V49.8zm0 18.6l38 21.4 38-21.4v10.9L52 100.7l-38-21.4V68.4z" fill="#FF3621" transform="translate(0 2)"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="148" y="76" fill="#0F172A" font-size="40" font-weight="700" letter-spacing="-1">Databricks Lakehouse</text>
+    <text x="148" y="118" fill="#64748B" font-size="30" font-weight="600" letter-spacing="3">STUDIO</text>
+  </g>
+</svg>
